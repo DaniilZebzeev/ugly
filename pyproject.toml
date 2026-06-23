@@ -1,0 +1,10 @@
+[project]
+name = "ugly"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.138.0",
+    "pydantic>=2.13.4",
+    "sqlalchemy>=2.0.51",
+]
